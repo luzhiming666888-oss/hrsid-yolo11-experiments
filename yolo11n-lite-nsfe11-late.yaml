@@ -1,3 +1,4 @@
+# Adapted from Ultralytics YOLO11, AGPL-3.0 (https://ultralytics.com/license)
 # YOLO11n + Lite-NSFE11 late_compress at shallow P2/P3 only (HRSID gate / exp06).
 # Same as yolo11n-lite-nsfe11.yaml except LiteNSFE11 gets late_compress=True.
 nc: 1
