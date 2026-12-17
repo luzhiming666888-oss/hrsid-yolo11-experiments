@@ -1,0 +1,42 @@
+{
+  "exp06g-late": {
+    "file": "exp06g-late.pt",
+    "architecture": "yolo11n-lite-nsfe11-late.yaml",
+    "bytes": 5552862,
+    "sha256": "57d93183f50f27a65e06a26fff560adcdb9c374566b84ed349b61cd53bd30a59",
+    "original_best_pt_sha256": "bab3245ac31e00195d71b8fc212d400939b92cec7110e8a9346163ddcf6fba19",
+    "non_pickle_zip_entries_byte_identical": 534
+  },
+  "exp06g-lite": {
+    "file": "exp06g-lite.pt",
+    "architecture": "yolo11n-lite-nsfe11.yaml",
+    "bytes": 5439472,
+    "sha256": "6b894b12a0a201489591d648543613d119d106294005e5a0f37513dd0322b25e",
+    "original_best_pt_sha256": "7dfa8e068f3e88c436577f93f7f50aaeae3e89827c13ee6498e13d9e20fce581",
+    "non_pickle_zip_entries_byte_identical": 534
+  },
+  "exp06g-y11": {
+    "file": "exp06g-y11.pt",
+    "architecture": "yolo11n.yaml",
+    "bytes": 5455076,
+    "sha256": "803bf243c8a79df671872157176ecbee4cd89ccb1e0095d7cef539d2f8ed8be4",
+    "original_best_pt_sha256": "fe036e42c0c8ac2e9c8910092f0178595cf44b107defbb5e6843f966cff5a24b",
+    "non_pickle_zip_entries_byte_identical": 508
+  },
+  "yolo11n-hrsid-baseline": {
+    "file": "yolo11n-hrsid-baseline.pt",
+    "architecture": "yolo11n.yaml",
+    "bytes": 5487951,
+    "sha256": "795c8e6fe8aec9b6819acde41eaa8ed0967fc1bea9f2d304833cac24d05cf217",
+    "original_best_pt_sha256": "ef13703465274bc93faaa2743eb2846a4669616d075aedf76d6af4d838c589bf",
+    "non_pickle_zip_entries_byte_identical": 508
+  },
+  "yolo11n-lite-nsfe11-hrsid": {
+    "file": "yolo11n-lite-nsfe11-hrsid.pt",
+    "architecture": "yolo11n-lite-nsfe11.yaml",
+    "bytes": 5471512,
+    "sha256": "75c19673c8597ef4f3e97b580457d586ea883389492ea77c1a0a607859e479a9",
+    "original_best_pt_sha256": "11b0d359fdc15674c97cae5942452966e2e0c9e4c9449b406f7d4f0e6d3a63f8",
+    "non_pickle_zip_entries_byte_identical": 534
+  }
+}
